@@ -9,3 +9,5 @@ I could not figure out how to make mutt binary package work with PGP.
   - Add `pinentry-program /usr/pkg/bin/pinentry` into `~/.gnupg/gpg-agent.conf`
 - Configure mutt
   - Add `set crypt_use_gpgme=yes` and `set pgp_use_gpg_agent=yes` into `~/.muttrc`
+- Test
+  - Run `eval $(gpg-agent --daemon); mutt`
