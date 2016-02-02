@@ -1,4 +1,4 @@
-I could not figure out how to make mutt binary package work with PGP.
+I could not figure out how to make mutt binary package work with PGP.  Here is what I did (yes, build from pkgsrc source):
 
 - Install mutt + gpgme + gnupg2
   - Build mutt with `PKG_OPTIONS.mutt+=gpgme`
